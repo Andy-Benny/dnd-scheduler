@@ -267,7 +267,7 @@ function AvailabilityGrid({
 
       for (const cell of cells) {
         if (cell.state === "empty") {
-          if (runState && runState !== "empty" && runStart && runEnd) {
+          if (runState && runStart && runEnd) {
             ranges.push({
               start: runStart,
               end: runEnd,
@@ -294,7 +294,7 @@ function AvailabilityGrid({
           runEnd = cell.end;
         } else {
           // Close previous run & start a new one
-          if (runState !== "empty" && runStart && runEnd) {
+          if (runState && runStart && runEnd) {
             ranges.push({
               start: runStart,
               end: runEnd,
@@ -307,7 +307,7 @@ function AvailabilityGrid({
         }
       }
 
-      if (runState && runState !== "empty" && runStart && runEnd) {
+      if (runState && runStart && runEnd) {
         ranges.push({
           start: runStart,
           end: runEnd,

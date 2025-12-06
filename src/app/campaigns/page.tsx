@@ -94,8 +94,8 @@ export default function CampaignListPage() {
                   </Link>
 
                   {c.description && (
-                    <p classname="text-sm text-gray-400">{c.description}</p>
-                  )}
+                    <p className="text-sm text-gray-400">{c.description}</p>
+                    )}
 
                   <p className="text-xs text-gray-500">
                     Created: {formatDateTimeLocal(c.created_at)}
